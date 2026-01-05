@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LiveAvatar</title>
+  <style>
+    html, body {
+      height: 100%;
+      width: 100%;
+      margin: 0;
+      background: #000;
+      overflow: hidden;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+    iframe {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      border: 0;
+      display: block;
+      background: #000;
+    }
+    .bar {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: rgba(0,0,0,.6);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      font-size: 14px;
+      line-height: 1.2;
+    }
+    .bar a {
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 10px;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+    .bar a:hover { border-color: rgba(255,255,255,.5); }
+    .bar span { opacity: .9; }
+  </style>
+</head>
+<body>
+  <iframe
+    src="https://embed.liveavatar.com/v1/a58e046a-8609-4cc1-bfaa-c88a1666f1c4"
+    title="LiveAvatar"
+    allow="microphone *; camera *; autoplay *; fullscreen *"
+    allowfullscreen
+  ></iframe>
+
+  <div class="bar">
+    <span>Wenn Embed/Mikro blockiert: direkt öffnen.</span>
+    <a href="https://embed.liveavatar.com/v1/a58e046a-8609-4cc1-bfaa-c88a1666f1c4" target="_blank" rel="noopener">Direkt öffnen</a>
+  </div>
+</body>
+</html>
